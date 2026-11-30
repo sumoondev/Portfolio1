@@ -3,12 +3,11 @@
 ## In Progress
 - [ ] 3D Modeling in Blender
   - [ ] Monitor
-  - [ ] Laptop Stand
+  - [ ] Mouse
+  - [ ] Keyboard
 
 ## Backlog
 - [ ] 3D Modeling in Blender
-  - [ ] Mouse
-  - [ ] Keyboard
   - [ ] Mobile
   - [ ] Book
   - [ ] Curtains
@@ -36,3 +35,4 @@
   - [x] Desk
   - [x] Bookshelf
   - [x] Laptop
+  - [x] Laptop Stand
