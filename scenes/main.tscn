@@ -1,5 +1,17 @@
 [gd_scene format=3 uid="uid://b7g6khc46afjs"]
 
+[sub_resource type="ViewportTexture" id="ViewportTexture_qal31"]
+viewport_path = NodePath("MeshInstance3D/SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8d472"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_qal31")
+
+[sub_resource type="QuadMesh" id="QuadMesh_8d472"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_8d472")
+size = Vector2(0.29, 0.189)
+
 [node name="Main" type="Node3D" unique_id=655836107]
 
 [node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=85240187]
@@ -11,23 +23,28 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.5, -0.1, 2.5)
 size = Vector3(5, 0.2, 5)
 
 [node name="Wall" type="Node3D" parent="." unique_id=9773615]
+metadata/_edit_lock_ = true
 
 [node name="South" type="CSGBox3D" parent="Wall" unique_id=1544045746]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.5, 1.2, -0.05)
 size = Vector3(3.2, 2.4, 0.1)
+metadata/_edit_lock_ = true
 
 [node name="CSGBox3D" type="CSGBox3D" parent="Wall/South" unique_id=1112154501]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.04000008, 0.3399999, -0.29)
 operation = 2
 size = Vector3(1.75, 1, 1)
+metadata/_edit_lock_ = true
 
 [node name="East" type="CSGBox3D" parent="Wall" unique_id=1987430326]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, -0.05, 1.2, 1.4)
 size = Vector3(2.8, 2.4, 0.1)
+metadata/_edit_lock_ = true
 
 [node name="West" type="CSGBox3D" parent="Wall" unique_id=636850881]
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 3.05, 1.2, 1.4)
 size = Vector3(2.8, 2.4, 0.1)
+metadata/_edit_lock_ = true
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=482362785]
 transform = Transform3D(1, -1.6140925e-08, 1.0307118e-07, 1.614092e-08, 1, 4.4703487e-08, -1.0307118e-07, -4.4703487e-08, 1, 1.2499999, 0.93999994, 4.46)
@@ -38,7 +55,36 @@ fov = 30.0
 [node name="Table" type="CSGBox3D" parent="Props" unique_id=1569139743]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.33000004, 0.375, 0.63)
 size = Vector3(0.595, 0.75, 1.215)
+metadata/_edit_lock_ = true
 
 [node name="Bookshelf" type="CSGBox3D" parent="Props" unique_id=1240789355]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.66, 0.465, 0.17)
 size = Vector3(0.62, 0.93, 0.26)
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="." unique_id=1942371126]
+transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.33000004, 1.0150001, 0.90999997)
+mesh = SubResource("QuadMesh_8d472")
+
+[node name="Control" type="Control" parent="MeshInstance3D" unique_id=446484266]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TabContainer" type="TabContainer" parent="MeshInstance3D/Control" unique_id=588789]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+tab_alignment = 1
+current_tab = 0
+
+[node name="TextureRect" type="TextureRect" parent="MeshInstance3D/Control/TabContainer" unique_id=1161913811]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="SubViewport" type="SubViewport" parent="MeshInstance3D" unique_id=1729392010]
