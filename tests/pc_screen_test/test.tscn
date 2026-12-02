@@ -37,7 +37,8 @@ material_override = SubResource("StandardMaterial3D_xqux8")
 use_collision = true
 size = Vector3(10, 1, 10)
 
-[node name="Player" parent="." unique_id=904303705 instance=ExtResource("2_xqux8")]
+[node name="Player" parent="." unique_id=904303705 node_paths=PackedStringArray("pc_scene") instance=ExtResource("2_xqux8")]
+pc_scene = NodePath("../PCScene")
 
 [node name="PCScene" parent="." unique_id=862031543 instance=ExtResource("3_8s22k")]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -2.42)

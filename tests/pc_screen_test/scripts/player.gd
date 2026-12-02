@@ -6,8 +6,10 @@ const JUMP_VELOCITY = 4.5
 var MOUSE_SENS:float = 0.001
 
 @onready var head: Node3D = $Head
+@onready var shape_cast_3d: ShapeCast3D = $Head/Camera3D/ShapeCast3D
+@export var pc_scene: StaticBody3D
 
-var movement_locked: bool = false
+var input_locked: bool = false
 
 func _ready() -> void:
 	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
@@ -17,9 +19,10 @@ func _physics_process(delta: float) -> void:
 	if not is_on_floor():
 		velocity += get_gravity() * delta
 	
-	if movement_locked:
+	if input_locked:
 		velocity.x = 0.0
 		velocity.z = 0.0
+		move_and_slide()
 		return
 	
 	# Handle jump.
@@ -40,7 +43,7 @@ func _physics_process(delta: float) -> void:
 	move_and_slide()
 
 func _input(event: InputEvent) -> void:
-	if movement_locked:
+	if input_locked:
 		return
 	
 	if event is InputEventMouseMotion:
@@ -48,3 +51,11 @@ func _input(event: InputEvent) -> void:
 		head.rotation.x = clamp(head.rotation.x, -PI/2, PI/2)
 		
 		rotate_y(-event.relative.x * MOUSE_SENS)
+	
+	if event is InputEventMouse:
+		if Input.is_action_just_pressed("interact"):
+			if shape_cast_3d.is_colliding():
+				var collided = shape_cast_3d.get_collision_result()[0]["collider"]
+				if collided is PCStatic:
+					input_locked = true
+					head.look_at(pc_scene.position)
