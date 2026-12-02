@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://b7g6khc46afjs"]
 
+[ext_resource type="PackedScene" uid="uid://dtfgknj4ip25y" path="res://scenes/ui/control.tscn" id="1_o5qli"]
+
 [sub_resource type="ViewportTexture" id="ViewportTexture_qal31"]
 viewport_path = NodePath("MeshInstance3D/SubViewport")
 
@@ -65,26 +67,6 @@ size = Vector3(0.62, 0.93, 0.26)
 transform = Transform3D(-4.371139e-08, 0, 1, 0, 1, 0, -1, 0, -4.371139e-08, 0.33000004, 1.0150001, 0.90999997)
 mesh = SubResource("QuadMesh_8d472")
 
-[node name="Control" type="Control" parent="MeshInstance3D" unique_id=446484266]
-layout_mode = 3
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-
-[node name="TabContainer" type="TabContainer" parent="MeshInstance3D/Control" unique_id=588789]
-layout_mode = 1
-anchors_preset = 15
-anchor_right = 1.0
-anchor_bottom = 1.0
-grow_horizontal = 2
-grow_vertical = 2
-tab_alignment = 1
-current_tab = 0
-
-[node name="TextureRect" type="TextureRect" parent="MeshInstance3D/Control/TabContainer" unique_id=1161913811]
-layout_mode = 2
-metadata/_tab_index = 0
-
 [node name="SubViewport" type="SubViewport" parent="MeshInstance3D" unique_id=1729392010]
+
+[node name="Control" parent="MeshInstance3D/SubViewport" unique_id=167650471 instance=ExtResource("1_o5qli")]
