@@ -1,0 +1,43 @@
+[gd_scene format=3 uid="uid://61u8hlxixq5x"]
+
+[ext_resource type="Texture2D" uid="uid://c6l6uoyyj1v22" path="res://tests/pc_screen_test/assets/texture/interior_tiles_diff_1k.jpg" id="1_ag6fq"]
+[ext_resource type="PackedScene" uid="uid://bku40f3hh0jik" path="res://tests/pc_screen_test/scenes/player.tscn" id="2_xqux8"]
+[ext_resource type="PackedScene" uid="uid://c3smpkqcctct3" path="res://tests/pc_screen_test/scenes/pc_scene.tscn" id="3_8s22k"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_8s22k"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_xiryw"]
+sky_material = SubResource("ProceduralSkyMaterial_8s22k")
+
+[sub_resource type="Environment" id="Environment_x38ih"]
+background_mode = 2
+sky = SubResource("Sky_xiryw")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_xqux8"]
+albedo_texture = ExtResource("1_ag6fq")
+uv1_triplanar = true
+uv1_world_triplanar = true
+
+[node name="Test" type="Node3D" unique_id=801689978]
+
+[node name="Node" type="Node" parent="." unique_id=2113082519]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node" unique_id=2139399539]
+environment = SubResource("Environment_x38ih")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node" unique_id=666649956]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Floor" type="CSGBox3D" parent="." unique_id=914581254]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, -0.5, 0)
+material_override = SubResource("StandardMaterial3D_xqux8")
+use_collision = true
+size = Vector3(10, 1, 10)
+
+[node name="Player" parent="." unique_id=904303705 instance=ExtResource("2_xqux8")]
+
+[node name="PCScene" parent="." unique_id=862031543 instance=ExtResource("3_8s22k")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.6, -2.42)

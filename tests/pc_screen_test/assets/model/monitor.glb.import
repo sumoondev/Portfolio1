@@ -4,12 +4,12 @@ importer="scene"
 importer_version=1
 type="PackedScene"
 uid="uid://drc2idrsjwk27"
-path="res://.godot/imported/monitor.glb-0f0f6263049e163bbe2f36d10241e757.scn"
+path="res://.godot/imported/monitor.glb-e484ad91b6037ccd429f7695dad2956e.scn"
 
 [deps]
 
-source_file="res://tests/pc_screen_test/assets/monitor.glb"
-dest_files=["res://.godot/imported/monitor.glb-0f0f6263049e163bbe2f36d10241e757.scn"]
+source_file="res://tests/pc_screen_test/assets/model/monitor.glb"
+dest_files=["res://.godot/imported/monitor.glb-e484ad91b6037ccd429f7695dad2956e.scn"]
 
 [params]
 
@@ -19,7 +19,7 @@ nodes/root_script=null
 mesh_library/use_node_names_as_mesh_names=false
 array_mesh/deduplicate_surfaces=true
 nodes/apply_root_scale=true
-nodes/root_scale=1.0
+nodes/root_scale=0.4
 nodes/import_as_skeleton_bones=false
 nodes/use_name_suffixes=true
 nodes/use_node_type_suffixes=true

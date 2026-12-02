@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://phv0n3owt1xt"]
+
+[ext_resource type="Texture2D" uid="uid://c6l6uoyyj1v22" path="res://tests/pc_screen_test/assets/texture/interior_tiles_diff_1k.jpg" id="1_6xuqt"]
+
+[node name="PCControl" type="Control" unique_id=829613499]
+custom_minimum_size = Vector2(1280, 720)
+layout_mode = 3
+anchors_preset = 0
+offset_right = 40.0
+offset_bottom = 40.0
+
+[node name="BG" type="TextureRect" parent="." unique_id=1373757326]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_6xuqt")

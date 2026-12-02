@@ -1,0 +1,29 @@
+[gd_scene format=3 uid="uid://bku40f3hh0jik"]
+
+[ext_resource type="Script" uid="uid://ds33g646a1h5o" path="res://tests/pc_screen_test/scripts/player.gd" id="1_4cpgu"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_qal31"]
+radius = 0.25
+height = 1.8
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8d472"]
+radius = 0.05
+
+[node name="Player" type="CharacterBody3D" unique_id=904303705]
+collision_layer = 2
+collision_mask = 5
+script = ExtResource("1_4cpgu")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=750902788]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_qal31")
+
+[node name="Head" type="Node3D" parent="." unique_id=1285104536]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.5999999, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Head" unique_id=1408152772]
+
+[node name="ShapeCast3D" type="ShapeCast3D" parent="Head/Camera3D" unique_id=933301933]
+shape = SubResource("SphereShape3D_8d472")
+target_position = Vector3(0, 0, -2)
+collision_mask = 4
