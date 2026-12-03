@@ -21,10 +21,10 @@
 - [ ] Navigation Control
 - [ ] UI design
   - [ ] Laptop
-    - [ ] Profile
-    - [ ] Project
-    - [ ] About
-    - [ ] Support
+	- [ ] Profile
+	- [ ] Project
+	- [ ] About
+	- [ ] Support
   - [ ] Mobile
   - [ ] Books
 - [ ] Export and debug

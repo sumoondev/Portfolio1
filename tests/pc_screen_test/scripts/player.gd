@@ -1,4 +1,5 @@
 extends CharacterBody3D
+class_name Player
 
 const SPEED = 5.0
 const JUMP_VELOCITY = 4.5
@@ -12,12 +13,13 @@ var MOUSE_SENS:float = 0.001
 var input_locked: bool = false
 
 func _ready() -> void:
-	Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
+	add_to_group("player")
+	#Input.mouse_mode = Input.MOUSE_MODE_CAPTURED
 
 func _physics_process(delta: float) -> void:
 	# Add the gravity.
 	if not is_on_floor():
-		velocity += get_gravity() * delta
+		velocity += get_gravity() * delta * 1.5
 	
 	if input_locked:
 		velocity.x = 0.0
@@ -58,4 +60,9 @@ func _input(event: InputEvent) -> void:
 				var collided = shape_cast_3d.get_collision_result()[0]["collider"]
 				if collided is PCStatic:
 					input_locked = true
-					head.look_at(pc_scene.position)
+					collided.toggle_use()
+
+func _unhandled_input(event: InputEvent) -> void:
+	if event is InputEventMouseButton and event.pressed:
+		if Input.mouse_mode != Input.MOUSE_MODE_CAPTURED:
+			Input.mouse_mode = Input.MOUSE_MODE_CAPTURED

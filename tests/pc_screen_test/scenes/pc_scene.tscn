@@ -13,6 +13,8 @@ viewport_path = NodePath("SubViewport")
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_8d472"]
 resource_local_to_scene = true
 albedo_texture = SubResource("ViewportTexture_qal31")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_qal31")
 
 [sub_resource type="QuadMesh" id="QuadMesh_8d472"]
 size = Vector2(1.2, 0.675)
@@ -33,6 +35,11 @@ material_override = SubResource("StandardMaterial3D_8d472")
 mesh = SubResource("QuadMesh_8d472")
 
 [node name="SubViewport" type="SubViewport" parent="." unique_id=668793559]
+gui_embed_subwindows = true
 size = Vector2i(1280, 720)
 
 [node name="PCControl" parent="SubViewport" unique_id=829613499 instance=ExtResource("2_8rbhv")]
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=766466676]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0.24)
+projection = 1
