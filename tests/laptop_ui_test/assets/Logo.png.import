@@ -2,16 +2,16 @@
 
 importer="texture"
 type="CompressedTexture2D"
-uid="uid://d2egfc0tloyns"
-path="res://.godot/imported/pngwing.com.png-a83262ac3b5bda20b12205c998e98b42.ctex"
+uid="uid://b0jv3lhtthn0i"
+path="res://.godot/imported/Logo.png-3f977a0d5ba2a618daa7c5d856311a52.ctex"
 metadata={
 "vram_texture": false
 }
 
 [deps]
 
-source_file="res://tests/laptop_screen_test/assets/pngwing.com.png"
-dest_files=["res://.godot/imported/pngwing.com.png-a83262ac3b5bda20b12205c998e98b42.ctex"]
+source_file="res://tests/laptop_ui_test/assets/Logo.png"
+dest_files=["res://.godot/imported/Logo.png-3f977a0d5ba2a618daa7c5d856311a52.ctex"]
 
 [params]
 

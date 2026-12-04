@@ -1,0 +1,80 @@
+[gd_scene format=3 uid="uid://c7r5x7k11t7gm"]
+
+[ext_resource type="Script" uid="uid://bs4461vm73mkx" path="res://tests/laptop_ui_test/scripts/test.gd" id="1_ooabk"]
+[ext_resource type="PackedScene" uid="uid://cly1f8p1m15pi" path="res://tests/laptop_ui_test/scenes/ui/screen_ui.tscn" id="2_02bhf"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_vgalo"]
+sky_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+ground_horizon_color = Color(0.66224277, 0.6717428, 0.6867428, 1)
+
+[sub_resource type="Sky" id="Sky_ooabk"]
+sky_material = SubResource("ProceduralSkyMaterial_vgalo")
+
+[sub_resource type="Environment" id="Environment_02bhf"]
+background_mode = 2
+sky = SubResource("Sky_ooabk")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_vgalo"]
+albedo_color = Color(0, 0, 0, 1)
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_02bhf"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="ViewportTexture" id="ViewportTexture_igi0k"]
+viewport_path = NodePath("SubViewport")
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_41k1m"]
+resource_local_to_scene = true
+albedo_texture = SubResource("ViewportTexture_02bhf")
+emission_enabled = true
+emission_texture = SubResource("ViewportTexture_igi0k")
+
+[sub_resource type="QuadMesh" id="QuadMesh_8d472"]
+resource_local_to_scene = true
+material = SubResource("StandardMaterial3D_41k1m")
+size = Vector2(0.29, 0.189)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_ooabk"]
+albedo_color = Color(0, 0, 0, 1)
+
+[node name="Test" type="Node3D" unique_id=48890762]
+script = ExtResource("1_ooabk")
+
+[node name="Node" type="Node" parent="." unique_id=38196694]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="Node" unique_id=1542456791]
+environment = SubResource("Environment_02bhf")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="Node" unique_id=1550740024]
+transform = Transform3D(-0.8660254, -0.43301278, 0.25, 0, 0.49999997, 0.86602545, -0.50000006, 0.75, -0.43301266, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Node3D" type="Node3D" parent="." unique_id=2081600329]
+transform = Transform3D(1, 0, 0, 0, 0.9848077, -0.17364818, 0, 0.17364818, 0.9848077, 1.4901161e-08, 0.36949998, 0.14999999)
+
+[node name="UpperBody" type="CSGBox3D" parent="Node3D" unique_id=463826414]
+transform = Transform3D(1, 0, 0, 0, 0.98480785, 0.1736482, 0, -0.1736482, 0.98480785, -1.4901161e-08, 0.11028439, -0.12606592)
+material_override = SubResource("StandardMaterial3D_vgalo")
+size = Vector3(0.304, 0.215, 0.01)
+
+[node name="Screen" type="MeshInstance3D" parent="Node3D/UpperBody" unique_id=1007472263]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.004000008, 0.006000001)
+mesh = SubResource("QuadMesh_8d472")
+
+[node name="LowerBody" type="CSGBox3D" parent="Node3D" unique_id=2053601287]
+transform = Transform3D(1, 0, 0, 0, 1, -1.4901161e-08, 0, 1.4901161e-08, 1, 0, 0, 0)
+material_override = SubResource("StandardMaterial3D_ooabk")
+size = Vector3(0.304, 0.007, 0.215)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=1354521955]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.33000004)
+fov = 45.0
+size = 0.25
+far = 3.0
+
+[node name="SubViewport" type="SubViewport" parent="." unique_id=309661235]
+size = Vector2i(2560, 1664)
+
+[node name="ScreenUI" parent="SubViewport" unique_id=1912899296 instance=ExtResource("2_02bhf")]
+
+[connection signal="exit" from="SubViewport/ScreenUI" to="." method="_on_screen_ui_exit"]
