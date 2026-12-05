@@ -1,0 +1,57 @@
+[gd_resource type="Theme" format=3 uid="uid://d3g0ltpa1xujo"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lsicn"]
+bg_color = Color(0.105882354, 0.15686275, 0.21960784, 1)
+
+[sub_resource type="Gradient" id="Gradient_8abtk"]
+
+[sub_resource type="GradientTexture2D" id="GradientTexture2D_uvctp"]
+gradient = SubResource("Gradient_8abtk")
+fill_from = Vector2(0, 1.57)
+fill_to = Vector2(1, -0.85)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ckv4d"]
+texture = SubResource("GradientTexture2D_uvctp")
+modulate_color = Color(0.39159378, 0.5072637, 0.6502132, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
+bg_color = Color(0.09019608, 0.101960786, 0.12941177, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qal31"]
+content_margin_left = 32.0
+content_margin_top = 16.0
+bg_color = Color(0.6, 0.6, 0.6, 0.22352941)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.8239239, 0.82392395, 0.8239238, 1)
+corner_radius_top_left = 48
+corner_radius_top_right = 48
+corner_radius_bottom_right = 48
+corner_radius_bottom_left = 48
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_jog1x"]
+bg_color = Color(0.07058824, 0.07450981, 0.08235294, 1)
+
+[resource]
+App/base_type = &"PanelContainer"
+App/styles/panel = SubResource("StyleBoxFlat_lsicn")
+Content/base_type = &"PanelContainer"
+Content/styles/panel = SubResource("StyleBoxTexture_ckv4d")
+HBoxContainer/constants/separation = 10
+NavBar/base_type = &"PanelContainer"
+NavBar/styles/panel = SubResource("StyleBoxFlat_sexkl")
+NavButton/base_type = &"Button"
+NavButton/colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+NavButton/colors/font_pressed_color = Color(0.13422313, 0.51662904, 0.900415, 1)
+NavButton/font_sizes/font_size = 32
+NavContent/base_type = &"HBoxContainer"
+NavContent/constants/separation = 24
+ProfileCenterLeft/base_type = &"VBoxContainer"
+ProfileCenterLeft/constants/separation = 72
+RecentAcitvity/base_type = &"PanelContainer"
+RecentAcitvity/styles/panel = SubResource("StyleBoxFlat_qal31")
+VBoxContainer/constants/separation = 0
+WindowAccess/base_type = &"Panel"
+WindowAccess/styles/panel = SubResource("StyleBoxFlat_jog1x")

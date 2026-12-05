@@ -1,6 +1,5 @@
 [gd_scene format=3 uid="uid://c7r5x7k11t7gm"]
 
-[ext_resource type="Script" uid="uid://bs4461vm73mkx" path="res://tests/laptop_ui_test/scripts/test.gd" id="1_ooabk"]
 [ext_resource type="PackedScene" uid="uid://cly1f8p1m15pi" path="res://tests/laptop_ui_test/scenes/ui/screen_ui.tscn" id="2_02bhf"]
 
 [sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_vgalo"]
@@ -38,7 +37,6 @@ size = Vector2(0.29, 0.189)
 albedo_color = Color(0, 0, 0, 1)
 
 [node name="Test" type="Node3D" unique_id=48890762]
-script = ExtResource("1_ooabk")
 
 [node name="Node" type="Node" parent="." unique_id=38196694]
 
@@ -76,5 +74,4 @@ far = 3.0
 size = Vector2i(2560, 1664)
 
 [node name="ScreenUI" parent="SubViewport" unique_id=1912899296 instance=ExtResource("2_02bhf")]
-
-[connection signal="exit" from="SubViewport/ScreenUI" to="." method="_on_screen_ui_exit"]
+script = null
