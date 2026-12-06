@@ -1,11 +1,57 @@
 [gd_scene format=3 uid="uid://cly1f8p1m15pi"]
 
 [ext_resource type="Script" uid="uid://dyniik58gqjmv" path="res://tests/laptop_ui_test/scripts/ui/screen_ui.gd" id="1_sexkl"]
-[ext_resource type="Theme" uid="uid://d3g0ltpa1xujo" path="res://tests/laptop_ui_test/my_theme.tres" id="2_sexkl"]
 [ext_resource type="Texture2D" uid="uid://b0jv3lhtthn0i" path="res://tests/laptop_ui_test/assets/Logo.png" id="3_6w0bx"]
 [ext_resource type="Texture2D" uid="uid://ldld4u0yqpat" path="res://icon.svg" id="4_ocqhx"]
 
-[sub_resource type="Theme" id="Theme_8abtk"]
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
+content_margin_left = 16.0
+bg_color = Color(0.07058824, 0.07450981, 0.08235294, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_6w0bx"]
+bg_color = Color(0.09019608, 0.101960786, 0.12941177, 1)
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8d472"]
+bg_color = Color(0.071962915, 0.112401165, 0.16216516, 1)
+corner_radius_bottom_right = 96
+corner_radius_bottom_left = 96
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_qal31"]
+content_margin_left = 96.0
+content_margin_top = 80.0
+bg_color = Color(0, 0, 0, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ocqhx"]
+content_margin_top = 16.0
+content_margin_bottom = 24.0
+bg_color = Color(0.060196698, 0.099814616, 0.1430322, 0.827451)
+border_width_left = 5
+border_width_top = 5
+border_width_right = 5
+border_width_bottom = 5
+border_color = Color(0.48570347, 0.48570353, 0.4857033, 1)
+corner_radius_bottom_right = 24
+corner_radius_bottom_left = 24
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_8d472"]
+color = Color(0.50731444, 0.50731444, 0.5073144, 1)
+thickness = 5
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ckv4d"]
+content_margin_left = 16.0
+content_margin_top = 5.0
+content_margin_right = 16.0
+content_margin_bottom = 5.0
+bg_color = Color(0.15307656, 0.15307656, 0.15307647, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uvctp"]
+content_margin_left = 16.0
+content_margin_top = 5.0
+content_margin_right = 16.0
+content_margin_bottom = 5.0
+bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
 
 [node name="ScreenUI" type="Control" unique_id=1912899296]
 layout_mode = 3
@@ -16,187 +62,243 @@ grow_horizontal = 2
 grow_vertical = 2
 script = ExtResource("1_sexkl")
 
-[node name="Application" type="VBoxContainer" parent="." unique_id=242844953]
+[node name="BG" type="ColorRect" parent="." unique_id=1603362359]
 layout_mode = 1
 anchors_preset = 15
 anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
-theme = ExtResource("2_sexkl")
+color = Color(0.105882354, 0.15686275, 0.21960784, 1)
 
-[node name="WindowAccess" type="Panel" parent="Application" unique_id=2064583834]
-custom_minimum_size = Vector2(0, 48)
+[node name="WindowVBoxContainer" type="VBoxContainer" parent="." unique_id=464069989]
+layout_mode = 1
+anchors_preset = 10
+anchor_right = 1.0
+grow_horizontal = 2
+theme_override_constants/separation = 0
+
+[node name="WindowAccess" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1513488581]
+custom_minimum_size = Vector2(0, 64)
 layout_mode = 2
-theme = SubResource("Theme_8abtk")
-theme_type_variation = &"WindowAccess"
+theme_override_styles/panel = SubResource("StyleBoxFlat_sexkl")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Application/WindowAccess" unique_id=1726802915]
-layout_mode = 0
-offset_left = 10.0
-offset_right = 108.0
-offset_bottom = 40.0
-theme = ExtResource("2_sexkl")
-
-[node name="Exit" type="Button" parent="Application/WindowAccess/HBoxContainer" unique_id=1670092133]
+[node name="WindowAccessHBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/WindowAccess" unique_id=1031663616]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_constants/separation = 16
+
+[node name="ExitButton" type="Button" parent="WindowVBoxContainer/WindowAccess/WindowAccessHBoxContainer" unique_id=1937578482]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.78431374, 0.19607843, 0.15686275, 0.8666667)
+theme_override_font_sizes/font_size = 32
 text = "🔴"
 flat = true
 
-[node name="Minimize" type="Button" parent="Application/WindowAccess/HBoxContainer" unique_id=946770926]
+[node name="MinimizeButton" type="Button" parent="WindowVBoxContainer/WindowAccess/WindowAccessHBoxContainer" unique_id=1740999076]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 disabled = true
 text = "⚪"
 flat = true
 
-[node name="Maximize" type="Button" parent="Application/WindowAccess/HBoxContainer" unique_id=480517009]
+[node name="MaximizeButton" type="Button" parent="WindowVBoxContainer/WindowAccess/WindowAccessHBoxContainer" unique_id=555928633]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 disabled = true
 text = "⚪"
 flat = true
 
-[node name="NavBar" type="PanelContainer" parent="Application" unique_id=536881035]
+[node name="NavBarPanelContainer" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1356820751]
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavBar"
+theme_override_styles/panel = SubResource("StyleBoxFlat_6w0bx")
 
-[node name="NavContent" type="HBoxContainer" parent="Application/NavBar" unique_id=398878483]
+[node name="NavBarHBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/NavBarPanelContainer" unique_id=1451608974]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavContent"
+theme_override_constants/separation = 48
 alignment = 1
 
-[node name="Control" type="Control" parent="Application/NavBar/NavContent" unique_id=943339325]
-custom_minimum_size = Vector2(352, 0)
+[node name="LogoAndTuxbyte" type="HBoxContainer" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer" unique_id=129388117]
 layout_mode = 2
+theme_override_constants/separation = 15
 
-[node name="TuxByte" type="TextureRect" parent="Application/NavBar/NavContent/Control" unique_id=253431832]
-layout_mode = 0
-offset_left = 24.0
-offset_right = 144.0
-offset_bottom = 120.0
+[node name="Logo" type="TextureRect" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/LogoAndTuxbyte" unique_id=1591687592]
+custom_minimum_size = Vector2(128, 128)
+layout_mode = 2
 texture = ExtResource("3_6w0bx")
-expand_mode = 2
+expand_mode = 1
 stretch_mode = 4
 
-[node name="Label" type="Label" parent="Application/NavBar/NavContent/Control" unique_id=754516454]
-layout_mode = 0
-offset_left = 153.63
-offset_top = 26.0
-offset_right = 341.63
-offset_bottom = 93.0
+[node name="Name" type="Label" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/LogoAndTuxbyte" unique_id=1222609884]
+layout_mode = 2
 theme_override_font_sizes/font_size = 48
 text = "TuxByte"
 
-[node name="ProjectButton" type="Button" parent="Application/NavBar/NavContent" unique_id=1080241656]
+[node name="NavButtons" type="HBoxContainer" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer" unique_id=2065430447]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavButton"
-toggle_mode = true
-text = "Project"
-flat = true
+theme_override_constants/separation = 24
 
-[node name="ProfileButton" type="Button" parent="Application/NavBar/NavContent" unique_id=115383869]
+[node name="ProfileButton" type="Button" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons" unique_id=2050944679]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavButton"
+theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_font_sizes/font_size = 32
 toggle_mode = true
 button_pressed = true
 text = "Profile"
 flat = true
 
-[node name="AboutButton" type="Button" parent="Application/NavBar/NavContent" unique_id=1159762799]
-visible = false
+[node name="ProjectButton" type="Button" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons" unique_id=1635039571]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavButton"
+theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_font_sizes/font_size = 32
 toggle_mode = true
-text = "About"
+text = "Project"
 flat = true
 
-[node name="SupportButton" type="Button" parent="Application/NavBar/NavContent" unique_id=377883649]
+[node name="SupportButton" type="Button" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons" unique_id=1304077436]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"NavButton"
+theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_font_sizes/font_size = 32
 toggle_mode = true
 text = "Support"
 flat = true
 
-[node name="App" type="PanelContainer" parent="Application" unique_id=1983551106]
+[node name="PageContainer" type="MarginContainer" parent="WindowVBoxContainer" unique_id=696913659]
 layout_mode = 2
+size_flags_horizontal = 4
 size_flags_vertical = 3
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"App"
 
-[node name="Content" type="PanelContainer" parent="Application/App" unique_id=1829270390]
-custom_minimum_size = Vector2(2080, 1344)
+[node name="ProfilePage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1050567497]
+custom_minimum_size = Vector2(2260, 1200)
 layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 0
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"Content"
+theme_override_styles/panel = SubResource("StyleBoxFlat_8d472")
 
-[node name="ProflePage" type="ScrollContainer" parent="Application/App/Content" unique_id=1494818444]
-custom_minimum_size = Vector2(1960, 1224)
-layout_mode = 2
-size_flags_horizontal = 4
-size_flags_vertical = 4
-
-[node name="HBoxContainer" type="HBoxContainer" parent="Application/App/Content/ProflePage" unique_id=1235831103]
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage" unique_id=976127887]
 layout_mode = 2
 size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/separation = 0
 
-[node name="ProfileCenterLeft" type="VBoxContainer" parent="Application/App/Content/ProflePage/HBoxContainer" unique_id=1757249473]
-custom_minimum_size = Vector2(1365, 0)
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=1598643193]
 layout_mode = 2
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"ProfileCenterLeft"
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 7.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_qal31")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft" unique_id=152481471]
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer" unique_id=1664390229]
 layout_mode = 2
-theme_override_constants/separation = 44
+theme_override_constants/separation = 64
 
-[node name="ProfilePic" type="TextureRect" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/HBoxContainer" unique_id=2051149884]
-custom_minimum_size = Vector2(300, 300)
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer" unique_id=290826123]
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_constants/separation = 48
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1436170628]
+custom_minimum_size = Vector2(320, 320)
 layout_mode = 2
 texture = ExtResource("4_ocqhx")
 stretch_mode = 4
 
-[node name="VBoxContainer" type="VBoxContainer" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/HBoxContainer" unique_id=2045873269]
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1633456562]
 layout_mode = 2
-size_flags_vertical = 4
+alignment = 1
 
-[node name="Label" type="Label" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/HBoxContainer/VBoxContainer" unique_id=401039723]
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1600074854]
 layout_mode = 2
 theme_override_font_sizes/font_size = 48
 text = "Sumoon Byanjankar"
 
-[node name="Label2" type="Label" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/HBoxContainer/VBoxContainer" unique_id=570242356]
+[node name="Label2" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1415053581]
 layout_mode = 2
-theme_override_font_sizes/font_size = 24
+theme_override_font_sizes/font_size = 32
 text = "🇳🇵Nepal"
 
-[node name="RecentActivity" type="PanelContainer" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft" unique_id=1303122861]
-custom_minimum_size = Vector2(1032, 400)
-layout_mode = 2
-size_flags_horizontal = 0
-theme = ExtResource("2_sexkl")
-theme_type_variation = &"RecentAcitvity"
-
-[node name="VBoxContainer" type="VBoxContainer" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/RecentActivity" unique_id=719722784]
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer" unique_id=354651210]
+custom_minimum_size = Vector2(1152, 360)
 layout_mode = 2
 size_flags_horizontal = 0
 size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ocqhx")
 
-[node name="Label" type="Label" parent="Application/App/Content/ProflePage/HBoxContainer/ProfileCenterLeft/RecentActivity/VBoxContainer" unique_id=475770264]
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=137567930]
 layout_mode = 2
-theme_override_font_sizes/font_size = 32
-text = "Recent Activity"
+theme_override_constants/separation = 7
 
-[node name="PanelContainer2" type="PanelContainer" parent="Application/App/Content/ProflePage/HBoxContainer" unique_id=484856443]
-custom_minimum_size = Vector2(585, 0)
+[node name="RecentActivity" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1232010381]
 layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "        Recent Projects"
+
+[node name="HSeparator" type="HSeparator" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=517194914]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_8d472")
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1932857169]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ckv4d")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=725494132]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=207966093]
+layout_mode = 2
+texture = ExtResource("4_ocqhx")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1578685515]
+layout_mode = 2
+text = "Landslide Risk Assessment"
+
+[node name="Control" type="Control" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=116680568]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=2143391513]
+layout_mode = 2
+size_flags_vertical = 4
+text = "Link"
+
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1733369382]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uvctp")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2" unique_id=1959267666]
+layout_mode = 2
+theme_override_constants/separation = 16
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=1883659026]
+layout_mode = 2
+texture = ExtResource("4_ocqhx")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=932629699]
+layout_mode = 2
+text = "Portfolio using Godot"
+
+[node name="Control" type="Control" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=155416626]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=1126586925]
+layout_mode = 2
+size_flags_vertical = 4
+text = "Link"
+
+[node name="Button" type="Button" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=2118535093]
+layout_mode = 2
+text = "Explore Projects"
+
+[node name="VBoxContainer2" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=951841004]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_stretch_ratio = 3.0
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2" unique_id=1143989542]
+layout_mode = 2
+text = "Github"
+uri = "https://github.com/sumoondev"
