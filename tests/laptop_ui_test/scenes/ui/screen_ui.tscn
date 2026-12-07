@@ -53,6 +53,11 @@ content_margin_right = 16.0
 content_margin_bottom = 5.0
 bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ifrkb"]
+content_margin_left = 20.0
+content_margin_right = 40.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_56vtm"]
 content_margin_top = 96.0
 content_margin_right = 96.0
@@ -188,7 +193,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 3
 
 [node name="ProfilePage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1050567497]
-custom_minimum_size = Vector2(2260, 1200)
+custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_8d472")
 
@@ -309,6 +314,53 @@ text = "Link"
 layout_mode = 2
 text = "Explore Projects"
 
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer" unique_id=1124217636]
+custom_minimum_size = Vector2(1152, 180)
+layout_mode = 2
+size_flags_horizontal = 0
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ocqhx")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2" unique_id=688813374]
+layout_mode = 2
+theme_override_constants/separation = 7
+
+[node name="RecentActivity" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=406828988]
+layout_mode = 2
+theme_override_font_sizes/font_size = 20
+text = "        Comments"
+
+[node name="HSeparator" type="HSeparator" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=55289681]
+custom_minimum_size = Vector2(0, 16)
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_8d472")
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=1840525314]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ifrkb")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer" unique_id=1015060797]
+layout_mode = 2
+theme_override_constants/separation = 30
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer/HBoxContainer" unique_id=786200704]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("4_ocqhx")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextEdit" type="TextEdit" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer/HBoxContainer" unique_id=200598245]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_font_sizes/font_size = 32
+placeholder_text = "Send a message"
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer/HBoxContainer" unique_id=212551821]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
+text = "Send"
+
 [node name="VBoxContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=374018630]
 layout_mode = 2
 size_flags_horizontal = 3
@@ -331,12 +383,17 @@ layout_mode = 2
 layout_mode = 2
 alignment = 1
 
-[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1143989542]
+[node name="LinkButton" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=90822992]
 layout_mode = 2
 theme_override_font_sizes/font_size = 32
-text = "Github"
-uri = "https://github.com/sumoondev"
+text = "Tech Stack"
 
 [node name="VSeparator" type="HSeparator" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=561816006]
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxLine_qal31")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1872161643]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/VBoxContainer" unique_id=1946599149]
+layout_mode = 2
