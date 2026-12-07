@@ -53,6 +53,22 @@ content_margin_right = 16.0
 content_margin_bottom = 5.0
 bg_color = Color(0.15294118, 0.15294118, 0.15294118, 1)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_56vtm"]
+content_margin_top = 96.0
+content_margin_right = 96.0
+bg_color = Color(0.20392157, 0.20392157, 0.20392157, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogvg5"]
+bg_color = Color(0.27058825, 0.27058825, 0.27058825, 0.44313726)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+
+[sub_resource type="StyleBoxLine" id="StyleBoxLine_qal31"]
+color = Color(0.8776157, 0.8776158, 0.8776157, 1)
+thickness = 8
+
 [node name="ScreenUI" type="Control" unique_id=1912899296]
 layout_mode = 3
 anchors_preset = 15
@@ -293,12 +309,34 @@ text = "Link"
 layout_mode = 2
 text = "Explore Projects"
 
-[node name="VBoxContainer2" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=951841004]
+[node name="VBoxContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=374018630]
 layout_mode = 2
 size_flags_horizontal = 3
 size_flags_stretch_ratio = 3.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_56vtm")
 
-[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2" unique_id=1143989542]
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2" unique_id=745735788]
 layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer" unique_id=1656643183]
+custom_minimum_size = Vector2(0, 400)
+layout_mode = 2
+size_flags_vertical = 0
+theme_override_styles/panel = SubResource("StyleBoxFlat_ogvg5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer" unique_id=1142810771]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1001899543]
+layout_mode = 2
+alignment = 1
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1143989542]
+layout_mode = 2
+theme_override_font_sizes/font_size = 32
 text = "Github"
 uri = "https://github.com/sumoondev"
+
+[node name="VSeparator" type="HSeparator" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=561816006]
+layout_mode = 2
+theme_override_styles/separator = SubResource("StyleBoxLine_qal31")
