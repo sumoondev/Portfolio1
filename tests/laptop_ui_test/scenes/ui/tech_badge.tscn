@@ -1,0 +1,28 @@
+[gd_scene format=3 uid="uid://bggscu0u586w0"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lpfll"]
+content_margin_left = 8.0
+content_margin_top = 6.0
+content_margin_right = 8.0
+content_margin_bottom = 6.0
+bg_color = Color(0.16862746, 0.1764706, 0.19215687, 1)
+
+[node name="TechBadge" type="PanelContainer" unique_id=2140257385]
+custom_minimum_size = Vector2(140, 52)
+offset_right = 140.0
+offset_bottom = 52.0
+theme_override_styles/panel = SubResource("StyleBoxFlat_lpfll")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=50274685]
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer" unique_id=190055499]
+layout_mode = 2
+theme_override_constants/separation = 10
+alignment = 1
+
+[node name="Icon" type="TextureRect" parent="MarginContainer/HBoxContainer" unique_id=1217663589]
+custom_minimum_size = Vector2(32, 32)
+layout_mode = 2
+expand_mode = 1
+stretch_mode = 5
