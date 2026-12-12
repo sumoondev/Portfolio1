@@ -2,7 +2,25 @@
 
 [ext_resource type="Script" uid="uid://dyniik58gqjmv" path="res://tests/laptop_ui_test/scripts/ui/screen_ui.gd" id="1_sexkl"]
 [ext_resource type="Texture2D" uid="uid://b0jv3lhtthn0i" path="res://tests/laptop_ui_test/assets/Logo.png" id="3_6w0bx"]
+[ext_resource type="FontFile" uid="uid://b886q5wyapk0f" path="res://tests/laptop_ui_test/assets/fonts/Redaction_50/Redaction50-Bold.ttf" id="3_uvctp"]
+[ext_resource type="FontFile" uid="uid://b2nuotmew0d78" path="res://tests/laptop_ui_test/assets/fonts/Redaction_50/Redaction50-Regular.ttf" id="4_a2boc"]
 [ext_resource type="Texture2D" uid="uid://ldld4u0yqpat" path="res://icon.svg" id="4_ocqhx"]
+[ext_resource type="FontFile" uid="uid://dq8a0euvaiyxd" path="res://tests/laptop_ui_test/assets/fonts/Redaction_50/Redaction50-Italic.ttf" id="6_2s73y"]
+[ext_resource type="Texture2D" uid="uid://bmbx07g7pyh13" path="res://tests/laptop_ui_test/assets/svgs/Blender.svg" id="7_a2boc"]
+[ext_resource type="Texture2D" uid="uid://dxnkkcmjktaos" path="res://tests/laptop_ui_test/assets/svgs/c++-light.svg" id="8_2s73y"]
+[ext_resource type="Texture2D" uid="uid://bfnyt5eust4ff" path="res://tests/laptop_ui_test/assets/svgs/css3-light.svg" id="9_a0quq"]
+[ext_resource type="Texture2D" uid="uid://c7ruumqn0v6oh" path="res://tests/laptop_ui_test/assets/svgs/django-light.svg" id="10_l3oxy"]
+[ext_resource type="Texture2D" uid="uid://rv1p63j3gd2" path="res://tests/laptop_ui_test/assets/svgs/docker-light.svg" id="11_teuby"]
+[ext_resource type="Texture2D" uid="uid://d005mmnkg22sl" path="res://tests/laptop_ui_test/assets/svgs/figma-light.svg" id="12_lpfll"]
+[ext_resource type="Texture2D" uid="uid://ddch6ji4hm40j" path="res://tests/laptop_ui_test/assets/svgs/git-light.svg" id="13_nq1el"]
+[ext_resource type="Texture2D" uid="uid://ck7i3qgwjn20o" path="res://tests/laptop_ui_test/assets/svgs/Godot Engine.svg" id="14_jdn86"]
+[ext_resource type="Texture2D" uid="uid://bg0858oqfgtik" path="res://tests/laptop_ui_test/assets/svgs/html5-light.svg" id="15_u6lr3"]
+[ext_resource type="Texture2D" uid="uid://beb28orba5mvm" path="res://tests/laptop_ui_test/assets/svgs/java-light.svg" id="16_o3hmd"]
+[ext_resource type="Texture2D" uid="uid://bwruvayga4boj" path="res://tests/laptop_ui_test/assets/svgs/js-light.svg" id="17_5c5lm"]
+[ext_resource type="Texture2D" uid="uid://dkybb8j8pajra" path="res://tests/laptop_ui_test/assets/svgs/mysql-light.svg" id="18_h2uyi"]
+[ext_resource type="Texture2D" uid="uid://dpwh5cp3l4ofm" path="res://tests/laptop_ui_test/assets/svgs/python-light.svg" id="19_lpfll"]
+[ext_resource type="Texture2D" uid="uid://cjpricsn5632i" path="res://tests/laptop_ui_test/assets/svgs/react-light.svg" id="20_nq1el"]
+[ext_resource type="Texture2D" uid="uid://dd16we2i375lq" path="res://tests/laptop_ui_test/assets/svgs/threejs-light.svg" id="21_jdn86"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
 content_margin_left = 16.0
@@ -74,6 +92,16 @@ border_width_bottom = 8
 color = Color(0.8776157, 0.8776158, 0.8776157, 1)
 thickness = 8
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2s73y"]
+content_margin_left = 15.0
+content_margin_top = 15.0
+content_margin_right = 15.0
+content_margin_bottom = 15.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2boc"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
 [node name="ScreenUI" type="Control" unique_id=1912899296]
 layout_mode = 3
 anchors_preset = 15
@@ -94,9 +122,11 @@ color = Color(0.105882354, 0.15686275, 0.21960784, 1)
 
 [node name="WindowVBoxContainer" type="VBoxContainer" parent="." unique_id=464069989]
 layout_mode = 1
-anchors_preset = 10
+anchors_preset = 15
 anchor_right = 1.0
+anchor_bottom = 1.0
 grow_horizontal = 2
+grow_vertical = 2
 theme_override_constants/separation = 0
 
 [node name="WindowAccess" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1513488581]
@@ -132,6 +162,7 @@ flat = true
 [node name="NavBarPanelContainer" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1356820751]
 custom_minimum_size = Vector2(0, 120)
 layout_mode = 2
+size_flags_stretch_ratio = 2.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_6w0bx")
 
 [node name="NavBarHBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/NavBarPanelContainer" unique_id=1451608974]
@@ -152,6 +183,7 @@ stretch_mode = 4
 
 [node name="Name" type="Label" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/LogoAndTuxbyte" unique_id=1222609884]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 48
 text = "TuxByte"
 
@@ -163,6 +195,7 @@ theme_override_constants/separation = 24
 layout_mode = 2
 theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("4_a2boc")
 theme_override_font_sizes/font_size = 32
 toggle_mode = true
 button_pressed = true
@@ -173,6 +206,7 @@ flat = true
 layout_mode = 2
 theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("4_a2boc")
 theme_override_font_sizes/font_size = 32
 toggle_mode = true
 text = "Project"
@@ -182,6 +216,7 @@ flat = true
 layout_mode = 2
 theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("4_a2boc")
 theme_override_font_sizes/font_size = 32
 toggle_mode = true
 text = "Support"
@@ -191,6 +226,7 @@ flat = true
 layout_mode = 2
 size_flags_horizontal = 4
 size_flags_vertical = 3
+size_flags_stretch_ratio = 18.0
 
 [node name="ProfilePage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1050567497]
 custom_minimum_size = Vector2(2260, 1320)
@@ -231,11 +267,13 @@ alignment = 1
 
 [node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1600074854]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 48
 text = "Sumoon Byanjankar"
 
 [node name="Label2" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/VBoxContainer" unique_id=1415053581]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("6_2s73y")
 theme_override_font_sizes/font_size = 32
 text = "🇳🇵Nepal"
 
@@ -252,6 +290,7 @@ theme_override_constants/separation = 7
 
 [node name="RecentActivity" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1232010381]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 20
 text = "        Recent Projects"
 
@@ -274,6 +313,8 @@ texture = ExtResource("4_ocqhx")
 
 [node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1578685515]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 32
 text = "Landslide Risk Assessment"
 
 [node name="Control" type="Control" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=116680568]
@@ -283,6 +324,7 @@ size_flags_horizontal = 3
 [node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/HBoxContainer" unique_id=2143391513]
 layout_mode = 2
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("6_2s73y")
 text = "Link"
 
 [node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1733369382]
@@ -299,6 +341,8 @@ texture = ExtResource("4_ocqhx")
 
 [node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=932629699]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 32
 text = "Portfolio using Godot"
 
 [node name="Control" type="Control" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=155416626]
@@ -308,10 +352,12 @@ size_flags_horizontal = 3
 [node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/HBoxContainer" unique_id=1126586925]
 layout_mode = 2
 size_flags_vertical = 4
+theme_override_fonts/font = ExtResource("6_2s73y")
 text = "Link"
 
 [node name="Button" type="Button" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=2118535093]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 text = "Explore Projects"
 
 [node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer" unique_id=1124217636]
@@ -327,6 +373,7 @@ theme_override_constants/separation = 7
 
 [node name="RecentActivity" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer" unique_id=406828988]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 20
 text = "        Comments"
 
@@ -353,11 +400,13 @@ stretch_mode = 4
 [node name="TextEdit" type="TextEdit" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer/HBoxContainer" unique_id=200598245]
 layout_mode = 2
 size_flags_horizontal = 3
+theme_override_fonts/font = ExtResource("6_2s73y")
 theme_override_font_sizes/font_size = 32
 placeholder_text = "Send a message"
 
 [node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/PanelContainer/VBoxContainer/PanelContainer2/VBoxContainer/PanelContainer/HBoxContainer" unique_id=212551821]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 32
 text = "Send"
 
@@ -371,7 +420,7 @@ theme_override_styles/panel = SubResource("StyleBoxFlat_56vtm")
 layout_mode = 2
 
 [node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer" unique_id=1656643183]
-custom_minimum_size = Vector2(0, 400)
+custom_minimum_size = Vector2(0, 150)
 layout_mode = 2
 size_flags_vertical = 0
 theme_override_styles/panel = SubResource("StyleBoxFlat_ogvg5")
@@ -385,6 +434,7 @@ alignment = 1
 
 [node name="LinkButton" type="Label" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=90822992]
 layout_mode = 2
+theme_override_fonts/font = ExtResource("3_uvctp")
 theme_override_font_sizes/font_size = 32
 text = "Tech Stack"
 
@@ -392,8 +442,133 @@ text = "Tech Stack"
 layout_mode = 2
 theme_override_styles/separator = SubResource("StyleBoxLine_qal31")
 
-[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1872161643]
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer" unique_id=910957752]
 layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2s73y")
 
-[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/VBoxContainer" unique_id=1946599149]
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer" unique_id=1872161643]
 layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1946599149]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=928984440]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("7_a2boc")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=57151994]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("8_2s73y")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=621082947]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("9_a0quq")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=831363351]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("10_l3oxy")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=570313027]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("11_teuby")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect6" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=595732298]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("12_lpfll")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=2022724588]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=2012873289]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("13_nq1el")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=196499703]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("14_jdn86")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1628993511]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("15_u6lr3")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1576648960]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("16_o3hmd")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1741962853]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("17_5c5lm")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect6" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=2072597070]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("18_h2uyi")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HBoxContainer3" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer" unique_id=103826171]
+layout_mode = 2
+size_flags_horizontal = 4
+theme_override_constants/separation = 18
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer3" unique_id=643692547]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("19_lpfll")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer3" unique_id=1127398368]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("20_nq1el")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/VBoxContainer2/VBoxContainer/PanelContainer/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer3" unique_id=786383818]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("21_jdn86")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="BottomSpace" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1256326265]
+custom_minimum_size = Vector2(0, 100)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_a2boc")
