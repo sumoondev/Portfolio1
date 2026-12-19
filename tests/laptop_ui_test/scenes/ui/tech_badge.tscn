@@ -1,5 +1,7 @@
 [gd_scene format=3 uid="uid://bggscu0u586w0"]
 
+[ext_resource type="Texture2D" uid="uid://dxnkkcmjktaos" path="res://tests/laptop_ui_test/assets/svgs/c++-light.svg" id="1_gyb5p"]
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_lpfll"]
 content_margin_left = 8.0
 content_margin_top = 6.0
@@ -8,24 +10,51 @@ content_margin_bottom = 6.0
 bg_color = Color(0.16862746, 0.1764706, 0.19215687, 1)
 
 [node name="TechBadge" type="PanelContainer" unique_id=2140257385]
-custom_minimum_size = Vector2(140, 52)
+custom_minimum_size = Vector2(140, 50)
 offset_right = 140.0
 offset_bottom = 52.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_lpfll")
 
-[node name="MarginContainer" type="MarginContainer" parent="." unique_id=50274685]
+[node name="FoldableContainer" type="FoldableContainer" parent="." unique_id=1108645122]
 layout_mode = 2
 
-[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=1164064097]
+[node name="ScrollContainer" type="ScrollContainer" parent="FoldableContainer" unique_id=397558471]
 layout_mode = 2
-theme_override_constants/separation = 10
-alignment = 1
 
-[node name="Icon" type="TextureRect" parent="MarginContainer/VBoxContainer" unique_id=1217663589]
-custom_minimum_size = Vector2(32, 32)
+[node name="VBoxContainer" type="VBoxContainer" parent="FoldableContainer/ScrollContainer" unique_id=1202605675]
 layout_mode = 2
+
+[node name="TextureRect2" type="TextureRect" parent="FoldableContainer/ScrollContainer/VBoxContainer" unique_id=77905137]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("1_gyb5p")
 expand_mode = 1
-stretch_mode = 5
+stretch_mode = 4
 
-[node name="LinkButton" type="LinkButton" parent="MarginContainer/VBoxContainer" unique_id=566814883]
+[node name="TextureRect3" type="TextureRect" parent="FoldableContainer/ScrollContainer/VBoxContainer" unique_id=2037636478]
+custom_minimum_size = Vector2(75, 75)
 layout_mode = 2
+texture = ExtResource("1_gyb5p")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="FoldableContainer/ScrollContainer/VBoxContainer" unique_id=2017872137]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("1_gyb5p")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="FoldableContainer/ScrollContainer/VBoxContainer" unique_id=177321286]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("1_gyb5p")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect6" type="TextureRect" parent="FoldableContainer/ScrollContainer/VBoxContainer" unique_id=1056256502]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("1_gyb5p")
+expand_mode = 1
+stretch_mode = 4

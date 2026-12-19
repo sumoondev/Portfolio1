@@ -1,0 +1,287 @@
+[gd_scene format=3 uid="uid://bdbt26x0qwnsm"]
+
+[ext_resource type="FontFile" uid="uid://b2nuotmew0d78" path="res://tests/laptop_ui_test/assets/fonts/Redaction_50/Redaction50-Regular.ttf" id="1_gvvjd"]
+[ext_resource type="Texture2D" uid="uid://dxnkkcmjktaos" path="res://tests/laptop_ui_test/assets/svgs/c++-light.svg" id="2_wso08"]
+[ext_resource type="Texture2D" uid="uid://b6bnk3tuv36qo" path="res://tests/laptop_ui_test/assets/color_svg/html-5-svgrepo-com.svg" id="3_spqc4"]
+[ext_resource type="Texture2D" uid="uid://1kbhand3q02d" path="res://tests/laptop_ui_test/assets/color_svg/css-3-svgrepo-com.svg" id="4_i13t2"]
+[ext_resource type="Texture2D" uid="uid://df8bvs7m1tjwg" path="res://tests/laptop_ui_test/assets/color_svg/js-svgrepo-com.svg" id="5_j23yk"]
+[ext_resource type="Texture2D" uid="uid://d005mmnkg22sl" path="res://tests/laptop_ui_test/assets/svgs/figma-light.svg" id="6_pvvfm"]
+[ext_resource type="Texture2D" uid="uid://ddch6ji4hm40j" path="res://tests/laptop_ui_test/assets/svgs/git-light.svg" id="7_d1dee"]
+[ext_resource type="Texture2D" uid="uid://bcr2urhf0h05j" path="res://tests/laptop_ui_test/assets/color_svg/python-svgrepo-com.svg" id="8_1xspp"]
+[ext_resource type="Texture2D" uid="uid://beb28orba5mvm" path="res://tests/laptop_ui_test/assets/svgs/java-light.svg" id="9_3rddu"]
+[ext_resource type="Texture2D" uid="uid://bpf35rtt5ix58" path="res://tests/laptop_ui_test/assets/color_svg/node-js-svgrepo-com.svg" id="10_h586e"]
+[ext_resource type="Texture2D" uid="uid://c48mcyk2m8nbt" path="res://tests/laptop_ui_test/assets/color_svg/react-svgrepo-com.svg" id="11_ofw21"]
+[ext_resource type="Texture2D" uid="uid://dkybb8j8pajra" path="res://tests/laptop_ui_test/assets/svgs/mysql-light.svg" id="12_x3565"]
+[ext_resource type="Texture2D" uid="uid://oh1smo28uthx" path="res://tests/laptop_ui_test/assets/color_svg/docker-svgrepo-com.svg" id="13_d2xvi"]
+[ext_resource type="Texture2D" uid="uid://bmbx07g7pyh13" path="res://tests/laptop_ui_test/assets/svgs/Blender.svg" id="14_gqgxp"]
+[ext_resource type="Texture2D" uid="uid://dd16we2i375lq" path="res://tests/laptop_ui_test/assets/svgs/threejs-light.svg" id="15_lwnwp"]
+[ext_resource type="Texture2D" uid="uid://ck7i3qgwjn20o" path="res://tests/laptop_ui_test/assets/svgs/Godot Engine.svg" id="16_ykkot"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8foen"]
+content_margin_left = 24.0
+content_margin_top = 24.0
+content_margin_right = 24.0
+content_margin_bottom = 24.0
+bg_color = Color(0.06675503, 0.06675499, 0.06675497, 0.62352943)
+border_width_bottom = 200
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dap13"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_x5hbb"]
+content_margin_left = 15.0
+content_margin_top = 15.0
+content_margin_right = 15.0
+content_margin_bottom = 15.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_wso08"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[node name="ProfileRightPanel" type="PanelContainer" unique_id=1384906927]
+custom_minimum_size = Vector2(582, 1276)
+theme_override_styles/panel = SubResource("StyleBoxFlat_8foen")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=866573138]
+layout_mode = 2
+theme_override_constants/separation = 20
+
+[node name="TechStack" type="PanelContainer" parent="VBoxContainer" unique_id=2043224456]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/TechStack" unique_id=644218332]
+layout_mode = 2
+theme_override_constants/separation = 0
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/TechStack/VBoxContainer" unique_id=1693256472]
+layout_mode = 2
+theme_override_constants/separation = 18
+
+[node name="Button" type="Button" parent="VBoxContainer/TechStack/VBoxContainer/HBoxContainer" unique_id=1563945921]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+toggle_mode = true
+button_pressed = true
+text = "Tech Stack"
+flat = true
+
+[node name="Label2" type="Label" parent="VBoxContainer/TechStack/VBoxContainer/HBoxContainer" unique_id=41331283]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.9297146, 0.9297147, 0.9297146, 0.6862745)
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 48
+text = "15"
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/TechStack/VBoxContainer" unique_id=1266088934]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_x5hbb")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer" unique_id=1744673089]
+layout_mode = 2
+theme_override_constants/separation = 10
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer" unique_id=120039430]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="TextureRect2" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1756503561]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("2_wso08")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=797580643]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("3_spqc4")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1647035527]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("4_i13t2")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=387100310]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("5_j23yk")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect6" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=961388008]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("6_pvvfm")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HBoxContainer2" type="HBoxContainer" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer" unique_id=1524553533]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="TextureRect8" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1468985602]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("7_d1dee")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect3" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=928306843]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("8_1xspp")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect4" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1443838042]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("9_3rddu")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect7" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1354738971]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("10_h586e")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect5" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1951267692]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("11_ofw21")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="HBoxContainer4" type="HBoxContainer" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer" unique_id=2122075054]
+layout_mode = 2
+theme_override_constants/separation = 18
+alignment = 1
+
+[node name="TextureRect6" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=258526086]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("12_x3565")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect2" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=131032417]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("13_d2xvi")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=473736284]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("14_gqgxp")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="PanelContainer" type="ColorRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=15855181]
+custom_minimum_size = Vector2(80, 80)
+layout_mode = 2
+color = Color(1, 1, 1, 0.28627452)
+
+[node name="TextureRect3" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4/PanelContainer" unique_id=511876857]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 1
+anchors_preset = 8
+anchor_left = 0.5
+anchor_top = 0.5
+anchor_right = 0.5
+anchor_bottom = 0.5
+offset_left = -37.5
+offset_top = -37.5
+offset_right = 37.5
+offset_bottom = 37.5
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("15_lwnwp")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="TextureRect5" type="TextureRect" parent="VBoxContainer/TechStack/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer4" unique_id=1274868748]
+custom_minimum_size = Vector2(75, 75)
+layout_mode = 2
+texture = ExtResource("16_ykkot")
+expand_mode = 1
+stretch_mode = 4
+
+[node name="Links" type="PanelContainer" parent="VBoxContainer" unique_id=1173594138]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/Links" unique_id=487409475]
+layout_mode = 2
+
+[node name="Label2" type="Label" parent="VBoxContainer/Links/VBoxContainer" unique_id=111547616]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Links"
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer/Links/VBoxContainer" unique_id=798525976]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_wso08")
+
+[node name="PanelContainer3" type="PanelContainer" parent="VBoxContainer" unique_id=982141274]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="Label3" type="Label" parent="VBoxContainer/PanelContainer3" unique_id=1201166499]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Games"
+
+[node name="PanelContainer4" type="PanelContainer" parent="VBoxContainer" unique_id=96993854]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="Label4" type="Label" parent="VBoxContainer/PanelContainer4" unique_id=1227847564]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Projects"
+
+[node name="PanelContainer5" type="PanelContainer" parent="VBoxContainer" unique_id=452546709]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="Label6" type="Label" parent="VBoxContainer/PanelContainer5" unique_id=565127618]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Medals"
+
+[node name="PanelContainer6" type="PanelContainer" parent="VBoxContainer" unique_id=1839130885]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="Label7" type="Label" parent="VBoxContainer/PanelContainer6" unique_id=1880591480]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Certificates"
+
+[node name="PanelContainer7" type="PanelContainer" parent="VBoxContainer" unique_id=252225404]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="Label5" type="Label" parent="VBoxContainer/PanelContainer7" unique_id=1138025045]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Support"
