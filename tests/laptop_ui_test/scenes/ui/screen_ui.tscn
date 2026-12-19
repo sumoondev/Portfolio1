@@ -87,7 +87,7 @@ bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_56vtm"]
 content_margin_top = 96.0
-content_margin_right = 96.0
+content_margin_right = 160.0
 bg_color = Color(0.20392157, 0.20392157, 0.20392157, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ogvg5"]
@@ -264,7 +264,7 @@ theme_override_constants/separation = 0
 [node name="LeftPanel" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=1598643193]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 7.0
+size_flags_stretch_ratio = 6.5
 theme_override_styles/panel = SubResource("StyleBoxFlat_qal31")
 
 [node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/LeftPanel" unique_id=1664390229]
@@ -438,7 +438,7 @@ text = "Send"
 [node name="RightPanel" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer" unique_id=374018630]
 layout_mode = 2
 size_flags_horizontal = 3
-size_flags_stretch_ratio = 3.0
+size_flags_stretch_ratio = 3.5
 theme_override_styles/panel = SubResource("StyleBoxFlat_56vtm")
 
 [node name="ProfileRightPanel" parent="WindowVBoxContainer/PageContainer/ProfilePage/HBoxContainer/RightPanel" unique_id=1384906927 instance=ExtResource("7_dap13")]
