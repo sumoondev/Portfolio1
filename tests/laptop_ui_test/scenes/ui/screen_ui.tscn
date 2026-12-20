@@ -30,6 +30,7 @@
 [ext_resource type="Texture2D" uid="uid://bq03dhxy5wx6s" path="res://tests/laptop_ui_test/assets/color_svg/instagram-svgrepo-com.svg" id="27_8foen"]
 [ext_resource type="Texture2D" uid="uid://oo5p2hab7uxp" path="res://tests/laptop_ui_test/assets/color_svg/itch-io-svgrepo-com.svg" id="27_hgwgy"]
 [ext_resource type="Texture2D" uid="uid://daxd42wptbuk7" path="res://tests/laptop_ui_test/assets/color_svg/youtube-svgrepo-com.svg" id="29_nl1wy"]
+[ext_resource type="PackedScene" uid="uid://cy7luoxuxrkyj" path="res://tests/laptop_ui_test/scenes/ui/app_card.tscn" id="31_d0cg1"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
 content_margin_left = 16.0
@@ -840,6 +841,10 @@ text = "Sort by Recent"
 flat = true
 
 [node name="HFlowContainer" type="HFlowContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer" unique_id=1280389808]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="AppCard" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/HFlowContainer" unique_id=1066357807 instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
 [node name="BottomSpace" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1256326265]
