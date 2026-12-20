@@ -121,6 +121,14 @@ content_margin_right = 10.0
 content_margin_bottom = 10.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hgwgy"]
+bg_color = Color(0.036201008, 0.06755622, 0.101827405, 1)
+corner_radius_bottom_right = 96
+corner_radius_bottom_left = 96
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dap13"]
+bg_color = Color(0.6, 0.6, 0.6, 0.37254903)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2boc"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
@@ -215,7 +223,7 @@ theme_override_constants/separation = 24
 
 [node name="ProfileButton" type="Button" parent="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons" unique_id=2050944679]
 layout_mode = 2
-theme_override_colors/font_pressed_color = Color(0.123460956, 0.504403, 0.88361186, 1)
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.5058824, 0.88235295, 1)
 theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
 theme_override_fonts/font = ExtResource("4_a2boc")
 theme_override_font_sizes/font_size = 32
@@ -251,6 +259,7 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 18.0
 
 [node name="ProfilePage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1050567497]
+visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_8d472")
@@ -758,6 +767,80 @@ offset_bottom = 40.0
 texture = ExtResource("29_nl1wy")
 expand_mode = 1
 stretch_mode = 4
+
+[node name="ProjectPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1891910356]
+custom_minimum_size = Vector2(2260, 1320)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_hgwgy")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage" unique_id=1784260353]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer" unique_id=133514739]
+custom_minimum_size = Vector2(0, 128)
+layout_mode = 2
+
+[node name="HBoxContainer" type="HBoxContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer" unique_id=1358560340]
+layout_mode = 2
+theme_override_constants/separation = 135
+alignment = 1
+
+[node name="Button" type="Button" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer/HBoxContainer" unique_id=226111984]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.5058824, 0.88235295, 1)
+theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("3_uvctp")
+theme_override_font_sizes/font_size = 32
+toggle_mode = true
+button_pressed = true
+text = "All"
+flat = true
+
+[node name="Button2" type="Button" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1135298376]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.5058824, 0.88235295, 1)
+theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("3_uvctp")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dap13")
+toggle_mode = true
+text = "Games"
+flat = true
+
+[node name="Button3" type="Button" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer/HBoxContainer" unique_id=701786547]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.5058824, 0.88235295, 1)
+theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("3_uvctp")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dap13")
+toggle_mode = true
+text = "Non-Games"
+flat = true
+
+[node name="Control" type="Control" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1133650693]
+custom_minimum_size = Vector2(200, 0)
+layout_mode = 2
+
+[node name="Button4" type="Button" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/PanelContainer/HBoxContainer" unique_id=1005818945]
+layout_mode = 2
+theme_override_colors/font_pressed_color = Color(0.12156863, 0.5058824, 0.88235295, 1)
+theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("3_uvctp")
+theme_override_font_sizes/font_size = 32
+theme_override_styles/pressed = SubResource("StyleBoxFlat_dap13")
+disabled = true
+text = "Sort by Recent"
+flat = true
+
+[node name="HFlowContainer" type="HFlowContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer" unique_id=1280389808]
+layout_mode = 2
 
 [node name="BottomSpace" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1256326265]
 custom_minimum_size = Vector2(0, 100)

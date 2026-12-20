@@ -469,22 +469,6 @@ theme_override_fonts/font = ExtResource("1_gvvjd")
 theme_override_font_sizes/font_size = 48
 text = "7"
 
-[node name="Support" type="PanelContainer" parent="VBoxContainer" unique_id=252225404]
-layout_mode = 2
-theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
-
-[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Support" unique_id=1060828830]
-layout_mode = 2
-
-[node name="Label5" type="Button" parent="VBoxContainer/Support/HBoxContainer" unique_id=1512051090]
-layout_mode = 2
-theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
-theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
-theme_override_fonts/font = ExtResource("1_gvvjd")
-theme_override_font_sizes/font_size = 32
-text = "Support"
-flat = true
-
 [node name="Medals" type="PanelContainer" parent="VBoxContainer" unique_id=452546709]
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
@@ -526,3 +510,19 @@ theme_override_colors/font_color = Color(0.92941177, 0.92941177, 0.92941177, 0.6
 theme_override_fonts/font = ExtResource("1_gvvjd")
 theme_override_font_sizes/font_size = 44
 text = "5"
+
+[node name="Support" type="PanelContainer" parent="VBoxContainer" unique_id=252225404]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_dap13")
+
+[node name="HBoxContainer" type="HBoxContainer" parent="VBoxContainer/Support" unique_id=1060828830]
+layout_mode = 2
+
+[node name="Label5" type="Button" parent="VBoxContainer/Support/HBoxContainer" unique_id=1512051090]
+layout_mode = 2
+theme_override_colors/font_hover_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.29411766, 0.6156863, 0.972549, 1)
+theme_override_fonts/font = ExtResource("1_gvvjd")
+theme_override_font_sizes/font_size = 32
+text = "Support"
+flat = true
