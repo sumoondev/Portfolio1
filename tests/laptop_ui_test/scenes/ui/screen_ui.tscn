@@ -31,6 +31,7 @@
 [ext_resource type="Texture2D" uid="uid://oo5p2hab7uxp" path="res://tests/laptop_ui_test/assets/color_svg/itch-io-svgrepo-com.svg" id="27_hgwgy"]
 [ext_resource type="Texture2D" uid="uid://daxd42wptbuk7" path="res://tests/laptop_ui_test/assets/color_svg/youtube-svgrepo-com.svg" id="29_nl1wy"]
 [ext_resource type="PackedScene" uid="uid://cy7luoxuxrkyj" path="res://tests/laptop_ui_test/scenes/ui/app_card.tscn" id="31_d0cg1"]
+[ext_resource type="Texture2D" uid="uid://cnoike7iuchho" path="res://tests/laptop_ui_test/assets/Screenshot 2026-12-20 at 20.59.45.png" id="31_uxpjm"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
 content_margin_left = 16.0
@@ -137,6 +138,45 @@ content_margin_top = 45.0
 content_margin_right = 50.0
 content_margin_bottom = 45.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8nxg1"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4mpf"]
+bg_color = Color(0.13682574, 0.13682574, 0.13682568, 0.36078432)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.22130162, 0.22130162, 0.22130159, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sgfqa"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_top = 304
+border_width_bottom = 16
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2qnhy"]
+bg_color = Color(0.38738903, 0.387389, 0.38738889, 0.25490198)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 2
+shadow_offset = Vector2(4, 4)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2boc"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -267,7 +307,7 @@ size_flags_horizontal = 4
 size_flags_vertical = 3
 size_flags_stretch_ratio = 18.0
 
-[node name="ProfilePage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1050567497]
+[node name="ProfilePage" type="PanelContainer" parent="WindowVBoxContainer/PageContainer" unique_id=624456582]
 visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
@@ -860,8 +900,56 @@ size_flags_vertical = 3
 theme_override_constants/h_separation = 30
 theme_override_constants/v_separation = 30
 
-[node name="AppCard" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1066357807 instance=ExtResource("31_d0cg1")]
+[node name="AppCard" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1066357807]
+custom_minimum_size = Vector2(392, 469)
+custom_maximum_size = Vector2(392, 469)
+propagate_maximum_size = false
+clip_contents = true
 layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8nxg1")
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard" unique_id=555508662]
+layout_mode = 2
+texture = ExtResource("31_uxpjm")
+expand_mode = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard" unique_id=445675529]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c4mpf")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard" unique_id=562977550]
+layout_mode = 2
+uri = "https://github.com/sumoondev/portfolio1"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard" unique_id=101512834]
+visible = false
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sgfqa")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard/PanelContainer" unique_id=1469400571]
+z_index = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+uri = "https://google.com"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard/PanelContainer/LinkButton" unique_id=534373866]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2qnhy")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/AppCard/PanelContainer/LinkButton/PanelContainer" unique_id=1688171434]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 28
+text = "Open"
+horizontal_alignment = 1
 
 [node name="AppCard2" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=388891372 instance=ExtResource("31_d0cg1")]
 layout_mode = 2
