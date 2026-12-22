@@ -5,10 +5,27 @@
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8nxg1"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
-corner_radius_top_left = 16
-corner_radius_top_right = 16
-corner_radius_bottom_right = 16
-corner_radius_bottom_left = 16
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4mpf"]
+bg_color = Color(0.13682574, 0.13682574, 0.13682568, 0.36078432)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.22130162, 0.22130162, 0.22130159, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sgfqa"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -34,10 +51,14 @@ offset_right = 392.0
 offset_bottom = 469.0
 theme_override_styles/panel = SubResource("StyleBoxFlat_8nxg1")
 
-[node name="TextureRect" type="TextureRect" parent="." unique_id=114858519]
-custom_minimum_size = Vector2(0, 469)
+[node name="TextureRect" type="TextureRect" parent="." unique_id=555508662]
 layout_mode = 2
 texture = ExtResource("1_fjrel")
+expand_mode = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="." unique_id=445675529]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c4mpf")
 
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=101512834]
 custom_minimum_size = Vector2(280, 0)
