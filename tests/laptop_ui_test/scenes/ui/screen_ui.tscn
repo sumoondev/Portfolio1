@@ -123,12 +123,20 @@ content_margin_bottom = 10.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_hgwgy"]
+content_margin_bottom = 16.0
 bg_color = Color(0.036201008, 0.06755622, 0.101827405, 1)
 corner_radius_bottom_right = 96
 corner_radius_bottom_left = 96
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dap13"]
 bg_color = Color(0.6, 0.6, 0.6, 0.37254903)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fjrel"]
+content_margin_left = 90.0
+content_margin_top = 45.0
+content_margin_right = 50.0
+content_margin_bottom = 45.0
+bg_color = Color(0.6, 0.6, 0.6, 0)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2boc"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
@@ -840,11 +848,49 @@ disabled = true
 text = "Sort by Recent"
 flat = true
 
-[node name="HFlowContainer" type="HFlowContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer" unique_id=1280389808]
+[node name="ScrollContainer" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer" unique_id=1960268968]
 layout_mode = 2
 size_flags_vertical = 3
+theme_override_styles/panel = SubResource("StyleBoxFlat_fjrel")
 
-[node name="AppCard" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/HFlowContainer" unique_id=1066357807 instance=ExtResource("31_d0cg1")]
+[node name="HFlowContainer" type="HFlowContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer" unique_id=738054433]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme_override_constants/h_separation = 30
+theme_override_constants/v_separation = 30
+
+[node name="AppCard" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1066357807 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard2" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=388891372 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard3" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1681412822 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard4" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=593690160 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard5" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1133324087 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard6" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984446479 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard7" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=989625043 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard8" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984598042 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard9" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=453936667 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard10" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=619111615 instance=ExtResource("31_d0cg1")]
+layout_mode = 2
+
+[node name="AppCard11" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=2116195969 instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
 [node name="BottomSpace" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1256326265]
