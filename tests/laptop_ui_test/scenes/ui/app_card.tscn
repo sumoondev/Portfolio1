@@ -60,7 +60,12 @@ expand_mode = 1
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_c4mpf")
 
+[node name="LinkButton" type="LinkButton" parent="." unique_id=562977550]
+layout_mode = 2
+uri = "https://google.com"
+
 [node name="PanelContainer" type="PanelContainer" parent="." unique_id=101512834]
+visible = false
 custom_minimum_size = Vector2(280, 0)
 layout_mode = 2
 size_flags_horizontal = 4
