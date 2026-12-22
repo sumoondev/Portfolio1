@@ -178,6 +178,13 @@ corner_radius_bottom_left = 8
 shadow_size = 2
 shadow_offset = Vector2(4, 4)
 
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxpjm"]
+content_margin_left = 96.0
+content_margin_bottom = 16.0
+bg_color = Color(0.0782853, 0.12401947, 0.17807052, 1)
+corner_radius_bottom_right = 96
+corner_radius_bottom_left = 96
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_a2boc"]
 bg_color = Color(0.6, 0.6, 0.6, 0)
 
@@ -818,6 +825,7 @@ expand_mode = 1
 stretch_mode = 4
 
 [node name="ProjectPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1891910356]
+visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_hgwgy")
@@ -980,6 +988,16 @@ layout_mode = 2
 
 [node name="AppCard11" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=2116195969 instance=ExtResource("31_d0cg1")]
 layout_mode = 2
+
+[node name="SupportPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=2039602575]
+custom_minimum_size = Vector2(2260, 1320)
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_uxpjm")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="WindowVBoxContainer/PageContainer/SupportPage" unique_id=807276936]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
 
 [node name="BottomSpace" type="PanelContainer" parent="WindowVBoxContainer" unique_id=1256326265]
 custom_minimum_size = Vector2(0, 100)
