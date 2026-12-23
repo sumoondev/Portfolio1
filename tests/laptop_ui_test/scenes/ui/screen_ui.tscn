@@ -185,8 +185,6 @@ content_margin_left = 96.0
 content_margin_right = 50.0
 content_margin_bottom = 16.0
 bg_color = Color(0.0782853, 0.12401947, 0.17807052, 1)
-corner_radius_bottom_right = 96
-corner_radius_bottom_left = 96
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_haqqd"]
 content_margin_top = 64.0
@@ -332,7 +330,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 18.0
 
 [node name="ProfilePage" type="PanelContainer" parent="WindowVBoxContainer/PageContainer" unique_id=624456582]
-visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_8d472")
@@ -1007,6 +1004,7 @@ layout_mode = 2
 layout_mode = 2
 
 [node name="SupportPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=2039602575]
+visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_uxpjm")
@@ -1131,3 +1129,7 @@ visible = false
 custom_minimum_size = Vector2(0, 100)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_a2boc")
+
+[connection signal="pressed" from="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons/ProfileButton" to="." method="_on_profile_button_pressed"]
+[connection signal="pressed" from="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons/ProjectButton" to="." method="_on_project_button_pressed"]
+[connection signal="pressed" from="WindowVBoxContainer/NavBarPanelContainer/NavBarHBoxContainer/NavButtons/SupportButton" to="." method="_on_support_button_pressed"]
