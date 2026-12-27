@@ -11,7 +11,7 @@ config_version=5
 [application]
 
 config/name="Portfolio"
-run/main_scene="uid://c7r5x7k11t7gm"
+run/main_scene="uid://cly1f8p1m15pi"
 config/features=PackedStringArray("4.8", "GL Compatibility")
 config/icon="res://icon.svg"
 

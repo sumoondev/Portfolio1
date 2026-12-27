@@ -276,12 +276,12 @@ layout_mode = 2
 theme_override_constants/separation = 26
 alignment = 1
 
-[node name="LinkButton" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1916912950]
+[node name="GithubLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1916912950]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
 uri = "https://github.com/sumoondev"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkButton" unique_id=2123058291]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/GithubLink" unique_id=2123058291]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -290,12 +290,12 @@ texture = ExtResource("17_h586e")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton2" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=320895729]
+[node name="MailLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=320895729]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "mailto:sumoon.dev@gmail.com"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkButton2" unique_id=1123905562]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/MailLink" unique_id=1123905562]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -304,12 +304,12 @@ texture = ExtResource("18_ofw21")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton3" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1233788628]
+[node name="LinkedInLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1233788628]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://www.linkedin.com/in/sumoon-byanjankar-9043023b3 "
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkButton3" unique_id=611514086]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkedInLink" unique_id=611514086]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -318,12 +318,12 @@ texture = ExtResource("19_x3565")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton4" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1135088572]
+[node name="XLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=1135088572]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://x.com/SumoonDev"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkButton4" unique_id=341772189]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/XLink" unique_id=341772189]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -332,12 +332,12 @@ texture = ExtResource("20_d2xvi")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton5" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=50763781]
+[node name="ItchLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer" unique_id=50763781]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://sumoondev.itch.io/"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/LinkButton5" unique_id=572844071]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer/ItchLink" unique_id=572844071]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -351,12 +351,12 @@ layout_mode = 2
 theme_override_constants/separation = 26
 alignment = 1
 
-[node name="LinkButton" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1976959197]
+[node name="DiscordLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1976959197]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://discord.com/users/728603767003414589"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/LinkButton" unique_id=1365529864]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/DiscordLink" unique_id=1365529864]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -365,12 +365,12 @@ texture = ExtResource("22_lwnwp")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton2" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=2141738920]
+[node name="InstaLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=2141738920]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://https://www.instagram.com/sumoonbenz/github.com/sumoondev"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/LinkButton2" unique_id=1603555807]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/InstaLink" unique_id=1603555807]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -379,12 +379,12 @@ texture = ExtResource("23_ykkot")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton4" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1814935421]
+[node name="YoutubeLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1814935421]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://www.youtube.com/@awk.ack_timeout"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/LinkButton4" unique_id=1007476034]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/YoutubeLink" unique_id=1007476034]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -393,12 +393,12 @@ texture = ExtResource("24_x5hbb")
 expand_mode = 1
 stretch_mode = 4
 
-[node name="LinkButton5" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1661478128]
+[node name="SteamLink" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1661478128]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
+uri = "https://steamcommunity.com/profiles/76561198984999447/"
 
-[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/LinkButton5" unique_id=849637277]
+[node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/SteamLink" unique_id=849637277]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
@@ -410,9 +410,9 @@ stretch_mode = 4
 [node name="LinkButton6" type="LinkButton" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2" unique_id=1398164784]
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 2
-uri = "https://github.com/sumoondev"
 
 [node name="TextureRect" type="TextureRect" parent="VBoxContainer/Links/VBoxContainer/PanelContainer/VBoxContainer/HBoxContainer2/LinkButton6" unique_id=871150006]
+visible = false
 custom_minimum_size = Vector2(64, 64)
 layout_mode = 0
 offset_right = 40.0
