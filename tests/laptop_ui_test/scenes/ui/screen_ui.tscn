@@ -33,8 +33,11 @@
 [ext_resource type="Texture2D" uid="uid://vf7v4a1ex477" path="res://tests/laptop_ui_test/assets/color_svg/steam-svgrepo-com.svg" id="30_hjjpk"]
 [ext_resource type="PackedScene" uid="uid://cy7luoxuxrkyj" path="res://tests/laptop_ui_test/scenes/ui/app_card.tscn" id="31_d0cg1"]
 [ext_resource type="Texture2D" uid="uid://kupi1pifdlm7" path="res://tests/laptop_ui_test/assets/color_svg/google-play-svgrepo-com.svg" id="31_nl1wy"]
+[ext_resource type="Texture2D" uid="uid://bpf704q3fem5p" path="res://tests/laptop_ui_test/assets/project_texture/portfolio.jpg" id="33_nl1wy"]
 [ext_resource type="Texture2D" uid="uid://c81xrjsl22fh0" path="res://tests/laptop_ui_test/assets/color_svg/card-svgrepo-com.svg" id="33_p8tn3"]
 [ext_resource type="Texture2D" uid="uid://b4s0p4e5knak0" path="res://tests/laptop_ui_test/assets/arrow-collapse-svgrepo-com.png" id="34_hgwgy"]
+[ext_resource type="Texture2D" uid="uid://bsatpoelhr648" path="res://tests/laptop_ui_test/assets/project_texture/Brackets2DGame.jpg" id="34_xr4cc"]
+[ext_resource type="Texture2D" uid="uid://wt1qci2jyg3t" path="res://tests/laptop_ui_test/assets/project_texture/LRA.png" id="36_w36vp"]
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sexkl"]
 content_margin_left = 16.0
@@ -135,6 +138,84 @@ content_margin_top = 45.0
 content_margin_right = 50.0
 content_margin_bottom = 45.0
 bg_color = Color(0.6, 0.6, 0.6, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_8nxg1"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_c4mpf"]
+bg_color = Color(0.13682574, 0.13682574, 0.13682568, 0.36078432)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.22130162, 0.22130162, 0.22130159, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_sgfqa"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_top = 304
+border_width_bottom = 16
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2qnhy"]
+bg_color = Color(0.38738903, 0.387389, 0.38738889, 0.25490198)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 2
+shadow_offset = Vector2(4, 4)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_2esyk"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_yn805"]
+bg_color = Color(0.13682574, 0.13682574, 0.13682568, 0.36078432)
+border_width_left = 8
+border_width_top = 8
+border_width_right = 8
+border_width_bottom = 8
+border_color = Color(0.22130162, 0.22130162, 0.22130159, 1)
+corner_radius_top_left = 20
+corner_radius_top_right = 20
+corner_radius_bottom_right = 20
+corner_radius_bottom_left = 20
+expand_margin_left = 8.0
+expand_margin_top = 8.0
+expand_margin_right = 8.0
+expand_margin_bottom = 8.0
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1x72k"]
+bg_color = Color(0.6, 0.6, 0.6, 0)
+border_width_top = 304
+border_width_bottom = 16
+border_color = Color(0.8, 0.8, 0.8, 0)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ek0i0"]
+bg_color = Color(0.38738903, 0.387389, 0.38738889, 0.25490198)
+corner_radius_top_left = 8
+corner_radius_top_right = 8
+corner_radius_bottom_right = 8
+corner_radius_bottom_left = 8
+shadow_size = 2
+shadow_offset = Vector2(4, 4)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_uxpjm"]
 content_margin_left = 96.0
@@ -296,7 +377,6 @@ size_flags_vertical = 3
 size_flags_stretch_ratio = 18.0
 
 [node name="ProfilePage" type="PanelContainer" parent="WindowVBoxContainer/PageContainer" unique_id=624456582]
-visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_8d472")
@@ -979,6 +1059,7 @@ text = "Support"
 flat = true
 
 [node name="ProjectPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=1891910356]
+visible = false
 custom_minimum_size = Vector2(2260, 1320)
 layout_mode = 2
 theme_override_styles/panel = SubResource("StyleBoxFlat_hgwgy")
@@ -1061,37 +1142,172 @@ size_flags_vertical = 3
 theme_override_constants/h_separation = 30
 theme_override_constants/v_separation = 30
 
-[node name="AppCard2" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=388891372 groups=["NonGameCards"] instance=ExtResource("31_d0cg1")]
+[node name="Portfolio" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=388891372 groups=["GameCards"]]
+custom_minimum_size = Vector2(392, 469)
+custom_maximum_size = Vector2(392, 469)
+propagate_maximum_size = false
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_8nxg1")
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio" unique_id=555508662]
+layout_mode = 2
+texture = ExtResource("33_nl1wy")
+expand_mode = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio" unique_id=445675529]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_c4mpf")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio" unique_id=562977550]
+layout_mode = 2
+uri = "https://github.com/sumoondev/portfolio1.git"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio" unique_id=101512834]
+visible = false
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_sgfqa")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio/PanelContainer" unique_id=1469400571]
+z_index = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+uri = "https://google.com"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio/PanelContainer/LinkButton" unique_id=534373866]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2qnhy")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Portfolio/PanelContainer/LinkButton/PanelContainer" unique_id=1688171434]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 28
+text = "Open"
+horizontal_alignment = 1
+
+[node name="Brackeys3DGame" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1681412822 groups=["GameCards"]]
+custom_minimum_size = Vector2(392, 469)
+custom_maximum_size = Vector2(392, 469)
+propagate_maximum_size = false
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2esyk")
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame" unique_id=1682321163]
+layout_mode = 2
+texture = ExtResource("34_xr4cc")
+expand_mode = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame" unique_id=471584744]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yn805")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame" unique_id=1854667460]
+layout_mode = 2
+uri = "https://github.com/sumoondev/3d-game-brackeys.git"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame" unique_id=1455347167]
+visible = false
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_1x72k")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame/PanelContainer" unique_id=2115421013]
+z_index = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+uri = "https://google.com"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame/PanelContainer/LinkButton" unique_id=1725249242]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ek0i0")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/Brackeys3DGame/PanelContainer/LinkButton/PanelContainer" unique_id=1931001690]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 28
+text = "Open"
+horizontal_alignment = 1
+
+[node name="SquashTheCreeps" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=593690160 groups=["GameCards"] instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
-[node name="AppCard3" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1681412822 instance=ExtResource("31_d0cg1")]
+[node name="DodgeTheCreeps" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1133324087 groups=["GameCards"] instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
-[node name="AppCard4" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=593690160 instance=ExtResource("31_d0cg1")]
+[node name="LandslideRiskAssessment" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984446479 groups=["NonGameCards"]]
+custom_minimum_size = Vector2(392, 469)
+custom_maximum_size = Vector2(392, 469)
+propagate_maximum_size = false
+clip_contents = true
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_2esyk")
+
+[node name="TextureRect" type="TextureRect" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment" unique_id=1244234783]
+layout_mode = 2
+texture = ExtResource("36_w36vp")
+expand_mode = 1
+
+[node name="PanelContainer2" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment" unique_id=185738690]
+layout_mode = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_yn805")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment" unique_id=1580720383]
+layout_mode = 2
+uri = "https://github.com/sumoondev/landslide-susceptibility-dhading.git"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment" unique_id=1359884700]
+visible = false
+custom_minimum_size = Vector2(280, 0)
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+theme_override_styles/panel = SubResource("StyleBoxFlat_1x72k")
+
+[node name="LinkButton" type="LinkButton" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment/PanelContainer" unique_id=1048462239]
+z_index = 1
+custom_minimum_size = Vector2(0, 40)
+layout_mode = 2
+uri = "https://google.com"
+
+[node name="PanelContainer" type="PanelContainer" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment/PanelContainer/LinkButton" unique_id=1195383250]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_styles/panel = SubResource("StyleBoxFlat_ek0i0")
+
+[node name="Label" type="Label" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer/LandslideRiskAssessment/PanelContainer/LinkButton/PanelContainer" unique_id=1460648973]
+layout_mode = 2
+theme_override_fonts/font = ExtResource("4_a2boc")
+theme_override_font_sizes/font_size = 28
+text = "Open"
+horizontal_alignment = 1
+
+[node name="MobilePriceClassification" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=989625043 groups=["NonGameCards"] instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
-[node name="AppCard5" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1133324087 instance=ExtResource("31_d0cg1")]
+[node name="AimTraining" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984598042 groups=["GameCards"] instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
-[node name="AppCard6" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984446479 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard7" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=989625043 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard8" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1984598042 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard9" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=453936667 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard10" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=619111615 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard11" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=2116195969 instance=ExtResource("31_d0cg1")]
-layout_mode = 2
-
-[node name="AppCard12" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=1066357807 instance=ExtResource("31_d0cg1")]
+[node name="CanteenManagementSystem" parent="WindowVBoxContainer/PageContainer/ProjectPage/VBoxContainer/ScrollContainer/HFlowContainer" unique_id=453936667 groups=["NonGameCards"] instance=ExtResource("31_d0cg1")]
 layout_mode = 2
 
 [node name="SupportPage" type="ScrollContainer" parent="WindowVBoxContainer/PageContainer" unique_id=2039602575]
